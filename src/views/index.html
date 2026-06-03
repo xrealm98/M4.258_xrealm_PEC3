@@ -1,0 +1,41 @@
+<!doctype html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" type="text/css" href="../assets/styles/main.scss" />
+    <link rel="icon" href="../assets/images/icon.svg" />
+    <title>Jornadas Artesanas</title>
+  </head>
+  <body>
+    <include src="views/header.html"></include>
+    <main>
+      <div class="w-full md:w-1/4 m-auto bg-white p-16 rounded-xl md:border-2">
+        <div class="flex flex-row items-center justify-center gap-4 mb-2">
+          <i class="fa-solid fa-hands-holding text-accent"></i>
+          <h1 class="text-center text-2xl font-bold">Jornadas Artesanas</h1>
+        </div>
+
+        <nav
+          class="flex flex-col md:flex-row items-center justify-center gap-4 m-4"
+        >
+          <a href="./index.html" class="text-blue-500 hover:underline"
+            >Inicio</a
+          >
+          <a href="./speakers.html" class="text-blue-500 hover:underline"
+            >Ponentes</a
+          >
+          <a href="./article.html" class="text-blue-500 hover:underline"
+            >Artículo</a
+          >
+          <a href="./pageAI.html" class="text-blue-500 hover:underline"
+            >Página IA</a
+          >
+        </nav>
+      </div>
+    </main>
+    <include src="views/footer.html"></include>
+    <script type="module" src="../assets/scripts/main.js"></script>
+  </body>
+</html>

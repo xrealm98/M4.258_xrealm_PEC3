@@ -1,0 +1,330 @@
+// ============================================================
+// pageAI.scss — Cooking Contest 2024 · Contestants page
+// ============================================================
+
+// ── Variables ───────────────────────────────────────────────
+$font-family: "Inter", sans-serif;
+
+$color-white: #ffffff;
+$color-black: #000000;
+$color-text-primary: #111111;
+$color-text-secondary: #6b7280; // gray-500
+$color-border: #e5e7eb; // gray-200
+$color-card-bg: #ffffff;
+$color-footer-bg: #f9fafb; // gray-50
+
+$navbar-height: 64px;
+$max-width: 900px;
+$border-radius-card: 8px;
+
+// ── Reset / Base ─────────────────────────────────────────────
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-family;
+  color: $color-text-primary;
+  background-color: $color-white;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+// ── Navbar ───────────────────────────────────────────────────
+.navbar {
+  height: $navbar-height;
+  background-color: $color-white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  &__container {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__brand {
+    font-size: 14px;
+    font-weight: 600;
+    color: $color-text-primary;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+
+    @media (max-width: 600px) {
+      font-size: 12px;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+
+    @media (max-width: 600px) {
+      gap: 12px;
+    }
+  }
+
+  &__link {
+    font-size: 14px;
+    font-weight: 400;
+    color: $color-text-secondary;
+    transition: color 0.15s ease;
+
+    &:hover {
+      color: $color-text-primary;
+    }
+
+    &--active {
+      background-color: $color-black;
+      color: $color-white;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 500;
+
+      &:hover {
+        color: $color-white;
+        background-color: #222222;
+      }
+    }
+  }
+}
+
+// ── Hero ─────────────────────────────────────────────────────
+.hero {
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 64px 24px 0;
+
+  &__text {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  &__title {
+    font-size: 48px;
+    font-weight: 700;
+    color: $color-text-primary;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+  }
+
+  &__subtitle {
+    font-size: 15px;
+    color: $color-text-secondary;
+  }
+
+  &__image-wrapper {
+    width: 100%;
+    border-radius: $border-radius-card;
+    overflow: hidden;
+    aspect-ratio: 16 / 7;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+}
+
+// ── Recipes section ──────────────────────────────────────────
+.recipes {
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 64px 24px;
+
+  &__title {
+    font-size: 28px;
+    font-weight: 700;
+    color: $color-text-primary;
+    margin-bottom: 4px;
+  }
+
+  &__subtitle {
+    font-size: 14px;
+    color: $color-text-secondary;
+    margin-bottom: 32px;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+// ── Recipe card ──────────────────────────────────────────────
+.recipe-card {
+  background-color: $color-card-bg;
+  border: 1px solid $color-border;
+  border-radius: $border-radius-card;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  }
+
+  &__name {
+    font-size: 15px;
+    font-weight: 600;
+    color: $color-text-primary;
+    line-height: 1.4;
+  }
+
+  &__author {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  &__avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__author-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__author-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: $color-text-primary;
+  }
+
+  &__description {
+    font-size: 13px;
+    color: $color-text-secondary;
+    line-height: 1.5;
+  }
+}
+
+// ── Footer ───────────────────────────────────────────────────
+.footer {
+  background-color: $color-footer-bg;
+  border-top: 1px solid $color-border;
+  padding: 48px 24px;
+
+  &__container {
+    max-width: $max-width;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: 480px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__brand-col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  &__brand {
+    font-size: 14px;
+    font-weight: 600;
+    color: $color-text-primary;
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__social-link {
+    color: $color-text-secondary;
+    transition: color 0.15s ease;
+
+    &:hover {
+      color: $color-text-primary;
+    }
+
+    svg {
+      display: block;
+    }
+  }
+
+  &__col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__col-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: $color-text-primary;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__list-link {
+    font-size: 13px;
+    color: $color-text-secondary;
+    transition: color 0.15s ease;
+
+    &:hover {
+      color: $color-text-primary;
+    }
+  }
+}

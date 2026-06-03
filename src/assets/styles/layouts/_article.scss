@@ -1,0 +1,21 @@
+.article {
+  &__section-title {
+    @apply text-[1.5rem] md:text-[2rem] font-serif mb-4 pb-2 border-b-2 border-bg-secondary;
+  }
+  &__divider {
+    @apply border-t-4 border-accent/30 my-10;
+  }
+  &__list-item {
+    @apply leading-normal;
+  }
+  &__figure {
+    @apply w-full my-6;
+  }
+  &__figure-img {
+    @apply w-full max-h-[550px] object-cover rounded-sm;
+  }
+
+  &__figcaption {
+    @apply text-[0.85rem] text-black/80 text-center italic mt-2;
+  }
+}

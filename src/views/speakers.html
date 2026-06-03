@@ -1,0 +1,93 @@
+<!doctype html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" type="text/css" href="../assets/styles/main.scss" />
+    <link rel="icon" href="../assets/images/icon.svg" />
+    <title>Listado de ponentes</title>
+  </head>
+  <body>
+    <include src="views/header.html"></include>
+    <main class="w-full px-6 xl:px-[10%]">
+      <h1
+        class="text-[1.8rem] md:text-[2.5rem] font-semibold my-15 md:text-center"
+      >
+        Listado de ponentes
+      </h1>
+
+      <div
+        class="grid grid-cols-1 min-[480px]:grid-cols-2 min-[760px]:grid-cols-3 gap-8 mb-20"
+      >
+        <include
+          src="views/components/_speaker-card.html"
+          locals='{
+    "image": "../assets/images/speaker1.webp",
+    "alt": "Imagen de Alessandro Rossi",
+    "name": "Alessandro Rossi",
+    "badge": "Encuadernación",
+    "description": "Experto en restauración de libros antiguos y encuadernación artesanal con piel."
+  }'
+        ></include>
+
+        <include
+          src="views/components/_speaker-card.html"
+          locals='{
+    "image": "../assets/images/Speaker2.webp",
+    "alt": "Imagen de Pedro Rodriguez",
+    "name": "Pedro Rodriguez",
+    "badge": "Relojería",
+    "description": "Especialista en micromecánica y restauración de relojes de todo tipo."
+  }'
+        ></include>
+
+        <include
+          src="views/components/_speaker-card.html"
+          locals='{
+    "image": "../assets/images/Speaker3.webp",
+    "alt": "Imagen de Mei Lin",
+    "name": "Mei Lin",
+    "badge": "Cerámica Oriental",
+    "description": "Artesana especializada en técnicas tradicionales de cerámica oriental y decoración."
+  }'
+        ></include>
+
+        <include
+          src="views/components/_speaker-card.html"
+          locals='{
+    "image": "../assets/images/Speaker4.webp",
+    "alt": "Imagen de Ricardo Murillo",
+    "name": "Ricardo Murillo",
+    "badge": "Carpintería",
+    "description": "Carpintero con años de experiencia especializado en mobiliario rústico."
+  }'
+        ></include>
+
+        <include
+          src="views/components/_speaker-card.html"
+          locals='{
+    "image": "../assets/images/Speaker5.webp",
+    "alt": "Imagen de Dimitri Valls",
+    "name": "Dimitri Valls",
+    "badge": "Alfarería",
+    "description": "Maestro alfarero con taller propio desde hace 20 años, especializado en piezas creadas con técnicas tradicionales y acabados artesanales."
+  }'
+        ></include>
+
+        <include
+          src="views/components/_speaker-card.html"
+          locals='{
+    "image": "../assets/images/Speaker6.webp",
+    "alt": "Imagen de Marta Torres",
+    "name": "Marta Torres",
+    "badge": "Diseño Textil",
+    "description": "Diseñadora textil enfocada en tejidos sostenibles y técnicas de telar manual con fibras orgánicas."
+  }'
+        ></include>
+      </div>
+    </main>
+    <include src="views/footer.html"></include>
+    <script type="module" src="../assets/scripts/main.js"></script>
+  </body>
+</html>

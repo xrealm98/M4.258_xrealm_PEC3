@@ -1,0 +1,17 @@
+.footer {
+  &__contact-title {
+    @apply text-2xl font-semibold mb-3 pb-1 border-b border-black text-black;
+  }
+
+  &__contact-text {
+    @apply flex items-center gap-2;
+  }
+
+  &__nav-link {
+    @apply text-sm transition-colors hover:text-accent hover:underline;
+  }
+
+  &__social-link {
+    @apply text-xl transition-colors hover:text-accent;
+  }
+}
